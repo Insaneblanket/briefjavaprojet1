@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+    
+    <script>
+        var marks = 60
+
+        if (marks < 60) {
+            document.getElementById("result").innerHTML = "You failed"
+        }
+
+        else if (marks >= 60 && marks < 70) {
+            document.getElementById("result").innerHTML = "You got B"
+        }
+
+        else if (marks >= 70 && marks < 80) {
+            document.getElementById("result").innerHTML = "You got A-"
+        }
+
+        else if (marks >= 80 && marks < 90) {
+            document.getElementById("result").innerHTML = "You got A"
+        }
+
+        else {
+            document.getElementById("result").innerHTML = "YOu got A+"
+        }
+
+
+
+
+                var count = 0
+                    var target = 10
+
+                    while (count < target) {
+                        console.log("Hey I'm looping")
+                        count++
+                    }
+    </script>
+</body>
+</html>
